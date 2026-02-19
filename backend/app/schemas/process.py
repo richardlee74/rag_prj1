@@ -1,11 +1,11 @@
 from pydantic import BaseModel
-from typing import List, Dict, Optional
+from typing import List, Dict, Optional, Any
 
 class ProcessStep(BaseModel):
     id: str
     name: str
     tool: Optional[str] = None
-    params: Dict[str, str] = {}
+    params: Dict[str, Any] = {}
     description: Optional[str] = None
 
 class ProcessData(BaseModel):
@@ -20,3 +20,8 @@ class ComparisonRequest(BaseModel):
 class AnalysisRequest(BaseModel):
     file_path: str
     factory_name: str
+
+class ChatRequest(BaseModel):
+    question: str
+    factory_a_id: str
+    factory_b_id: str

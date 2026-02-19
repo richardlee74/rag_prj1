@@ -1,0 +1,708 @@
+2026-02-19 13:33:55,140 - INFO - Backend server starting/restarting...
+2026-02-19 13:35:06,671 - INFO - Upload request: factory=Factory_A, file=factory_A.pdf
+2026-02-19 13:35:06,673 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf. Starting Docling...
+2026-02-19 13:37:46,140 - INFO - Backend server starting/restarting...
+2026-02-19 13:38:31,369 - INFO - Upload request: factory=Factory_A, file=factory_A.pdf
+2026-02-19 13:38:31,370 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf. Starting Docling...
+2026-02-19 13:38:31,370 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf
+2026-02-19 13:38:31,392 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 13:38:31,565 - INFO - Going to convert document batch...
+2026-02-19 13:38:31,565 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 11ea31be9abc472bf019f6c97f75fd12
+2026-02-19 13:38:31,624 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 13:38:31,639 - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-02-19 13:38:31,692 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 13:38:31,711 - INFO - Registered ocr engines: ['auto', 'easyocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-02-19 13:38:31,809 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 13:38:31,812 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 13:38:32,519 - INFO - Accelerator device: 'cpu'
+2026-02-19 13:38:33,781 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 13:38:33,829 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 13:38:33,844 - INFO - Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-02-19 13:38:33,866 - INFO - Accelerator device: 'cpu'
+2026-02-19 13:38:35,271 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 13:38:35,276 - INFO - Registered table structure engines: ['docling_tableformer']
+2026-02-19 13:38:35,580 - INFO - Accelerator device: 'cpu'
+2026-02-19 13:38:36,081 - INFO - Processing document factory_A.pdf
+2026-02-19 13:38:48,217 - INFO - Finished converting document factory_A.pdf in 16.84 sec.
+2026-02-19 13:38:48,264 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 13:38:48,265 - INFO - Docling finished. Markdown length: 2359
+2026-02-19 13:38:48,265 - INFO - Extracting steps from markdown...
+2026-02-19 13:38:48,265 - INFO - Sending extract_steps request. Text length: 2359
+2026-02-19 13:39:09,371 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 13:39:09,376 - INFO - Raw Steps Response: ...
+2026-02-19 13:39:09,378 - INFO - Extracted 0 steps.
+2026-02-19 13:39:09,378 - INFO - Process data stored in session_store with ID: Factory_A_factory_A.pdf
+2026-02-19 13:39:09,390 - INFO - Upload request: factory=Factory_B, file=factory_B.pdf
+2026-02-19 13:39:09,391 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_B.pdf. Starting Docling...
+2026-02-19 13:39:09,392 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_B.pdf
+2026-02-19 13:39:09,433 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 13:39:09,434 - INFO - Going to convert document batch...
+2026-02-19 13:39:09,434 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 6d204c5a0f61fb6f12a7db33cf311988
+2026-02-19 13:39:09,436 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 13:39:09,438 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 13:39:09,438 - INFO - Accelerator device: 'cpu'
+2026-02-19 13:39:10,329 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 13:39:10,329 - INFO - Accelerator device: 'cpu'
+2026-02-19 13:39:11,337 - INFO - Accelerator device: 'cpu'
+2026-02-19 13:39:11,832 - INFO - Processing document factory_B.pdf
+2026-02-19 13:39:25,591 - INFO - Finished converting document factory_B.pdf in 16.20 sec.
+2026-02-19 13:39:25,599 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 13:39:25,600 - INFO - Docling finished. Markdown length: 2201
+2026-02-19 13:39:25,600 - INFO - Extracting steps from markdown...
+2026-02-19 13:39:25,600 - INFO - Sending extract_steps request. Text length: 2201
+2026-02-19 13:39:51,295 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 13:39:51,300 - INFO - Raw Steps Response: ...
+2026-02-19 13:39:51,302 - INFO - Extracted 0 steps.
+2026-02-19 13:39:51,303 - INFO - Process data stored in session_store with ID: Factory_B_factory_B.pdf
+2026-02-19 13:39:51,313 - INFO - Comparison request: Factory_A_factory_A.pdf vs Factory_B_factory_B.pdf
+2026-02-19 13:39:51,314 - INFO - Generating summary report. Prompt length: 489
+2026-02-19 13:40:47,136 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 13:40:47,141 - INFO - Summary report generated. Length: 1050
+2026-02-19 13:40:47,144 - INFO - Comparison completed successfully.
+2026-02-19 13:42:09,884 - INFO - Upload request: factory=Factory_A, file=factory_a_pos.md
+2026-02-19 13:42:09,885 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_a_pos.md. Starting Docling...
+2026-02-19 13:42:09,885 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_a_pos.md
+2026-02-19 13:42:09,888 - INFO - detected formats: [<InputFormat.MD: 'md'>]
+2026-02-19 13:42:09,889 - INFO - Going to convert document batch...
+2026-02-19 13:42:09,889 - INFO - Initializing pipeline for SimplePipeline with options hash 35a8e94b10f7fb06f9f42c09d469bf86
+2026-02-19 13:42:09,889 - INFO - Processing document factory_a_pos.md
+2026-02-19 13:42:11,715 - INFO - Finished converting document factory_a_pos.md in 1.84 sec.
+2026-02-19 13:42:11,723 - INFO - Docling conversion complete. Tables: 0
+2026-02-19 13:42:11,723 - INFO - Docling finished. Markdown length: 422
+2026-02-19 13:42:11,723 - INFO - Extracting steps from markdown...
+2026-02-19 13:42:11,723 - INFO - Sending extract_steps request. Text length: 422
+2026-02-19 13:42:26,146 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 13:42:26,150 - INFO - Raw Steps Response: ...
+2026-02-19 13:42:26,153 - INFO - Extracted 0 steps.
+2026-02-19 13:42:26,153 - INFO - Process data stored in session_store with ID: Factory_A_factory_a_pos.md
+2026-02-19 13:42:26,159 - INFO - Upload request: factory=Factory_B, file=factory_b_pos.md
+2026-02-19 13:42:26,160 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_b_pos.md. Starting Docling...
+2026-02-19 13:42:26,160 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_b_pos.md
+2026-02-19 13:42:26,163 - INFO - detected formats: [<InputFormat.MD: 'md'>]
+2026-02-19 13:42:26,163 - INFO - Going to convert document batch...
+2026-02-19 13:42:26,165 - INFO - Processing document factory_b_pos.md
+2026-02-19 13:42:28,181 - INFO - Finished converting document factory_b_pos.md in 2.02 sec.
+2026-02-19 13:42:28,196 - INFO - Docling conversion complete. Tables: 0
+2026-02-19 13:42:28,197 - INFO - Docling finished. Markdown length: 569
+2026-02-19 13:42:28,197 - INFO - Extracting steps from markdown...
+2026-02-19 13:42:28,197 - INFO - Sending extract_steps request. Text length: 569
+2026-02-19 13:42:30,793 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 13:42:30,797 - INFO - Raw Steps Response: ...
+2026-02-19 13:42:30,800 - INFO - Extracted 0 steps.
+2026-02-19 13:42:30,801 - INFO - Process data stored in session_store with ID: Factory_B_factory_b_pos.md
+2026-02-19 13:42:30,805 - INFO - Comparison request: Factory_A_factory_a_pos.md vs Factory_B_factory_b_pos.md
+2026-02-19 13:42:30,806 - INFO - Generating summary report. Prompt length: 489
+2026-02-19 13:49:45,065 - INFO - Backend server starting/restarting...
+2026-02-19 13:51:02,895 - INFO - Upload request: factory=Factory_A, file=factory_a_pos.md
+2026-02-19 13:51:02,897 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_a_pos.md. Starting Docling...
+2026-02-19 13:51:02,897 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_a_pos.md
+2026-02-19 13:51:02,899 - INFO - detected formats: [<InputFormat.MD: 'md'>]
+2026-02-19 13:51:02,900 - INFO - Going to convert document batch...
+2026-02-19 13:51:02,900 - INFO - Initializing pipeline for SimplePipeline with options hash 35a8e94b10f7fb06f9f42c09d469bf86
+2026-02-19 13:51:02,948 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 13:51:02,959 - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-02-19 13:51:02,960 - INFO - Processing document factory_a_pos.md
+2026-02-19 13:51:04,449 - INFO - Finished converting document factory_a_pos.md in 1.56 sec.
+2026-02-19 13:51:04,495 - INFO - Docling conversion complete. Tables: 0
+2026-02-19 13:51:04,496 - INFO - Docling finished. Markdown length: 422
+2026-02-19 13:51:04,496 - INFO - Extracting steps from markdown...
+2026-02-19 13:51:04,496 - INFO - Sending extract_steps request. Text length: 422
+2026-02-19 13:51:07,066 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 13:51:07,071 - INFO - Raw Steps Response: ...
+2026-02-19 13:51:07,073 - INFO - Extracted 0 steps.
+2026-02-19 13:51:07,073 - INFO - Process data stored in session_store with ID: Factory_A_factory_a_pos.md
+2026-02-19 13:51:07,079 - INFO - Upload request: factory=Factory_B, file=factory_b_pos.md
+2026-02-19 13:51:07,079 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_b_pos.md. Starting Docling...
+2026-02-19 13:51:07,079 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_b_pos.md
+2026-02-19 13:51:07,083 - INFO - detected formats: [<InputFormat.MD: 'md'>]
+2026-02-19 13:51:07,083 - INFO - Going to convert document batch...
+2026-02-19 13:51:07,083 - INFO - Processing document factory_b_pos.md
+2026-02-19 13:51:08,994 - INFO - Finished converting document factory_b_pos.md in 1.91 sec.
+2026-02-19 13:51:09,004 - INFO - Docling conversion complete. Tables: 0
+2026-02-19 13:51:09,005 - INFO - Docling finished. Markdown length: 569
+2026-02-19 13:51:09,005 - INFO - Extracting steps from markdown...
+2026-02-19 13:51:09,005 - INFO - Sending extract_steps request. Text length: 569
+2026-02-19 13:51:12,750 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 13:51:12,755 - INFO - Raw Steps Response: ...
+2026-02-19 13:51:12,758 - INFO - Extracted 0 steps.
+2026-02-19 13:51:12,759 - INFO - Process data stored in session_store with ID: Factory_B_factory_b_pos.md
+2026-02-19 13:51:12,767 - INFO - Comparison request: Factory_A_factory_a_pos.md vs Factory_B_factory_b_pos.md
+2026-02-19 13:51:12,768 - INFO - Generating summary report. Prompt length: 489
+2026-02-19 13:52:26,555 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 13:52:26,561 - INFO - Summary report generated. Length: 371
+2026-02-19 13:52:26,562 - INFO - Comparison completed successfully.
+2026-02-19 13:56:43,964 - INFO - Backend server starting/restarting...
+2026-02-19 13:57:57,101 - INFO - Backend server starting/restarting...
+2026-02-19 13:58:30,575 - INFO - Upload request: factory=Factory_A, file=factory_a_pos.md
+2026-02-19 13:58:30,577 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_a_pos.md. Starting Docling...
+2026-02-19 13:58:30,577 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_a_pos.md
+2026-02-19 13:58:30,580 - INFO - detected formats: [<InputFormat.MD: 'md'>]
+2026-02-19 13:58:30,581 - INFO - Going to convert document batch...
+2026-02-19 13:58:30,581 - INFO - Initializing pipeline for SimplePipeline with options hash 35a8e94b10f7fb06f9f42c09d469bf86
+2026-02-19 13:58:30,642 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 13:58:30,653 - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-02-19 13:58:30,654 - INFO - Processing document factory_a_pos.md
+2026-02-19 13:58:32,265 - INFO - Finished converting document factory_a_pos.md in 1.69 sec.
+2026-02-19 13:58:32,317 - INFO - Docling conversion complete. Tables: 0
+2026-02-19 13:58:32,317 - INFO - Docling finished. Markdown length: 422
+2026-02-19 13:58:32,317 - INFO - Extracting steps from markdown...
+2026-02-19 13:58:32,317 - INFO - Sending extract_steps request. Text length: 422
+2026-02-19 13:59:29,108 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 13:59:29,113 - INFO - Raw Steps Response: [
+  {
+    "id": "Step_1",
+    "name": "세정",
+    "tool": "SC-1 Batch Type",
+    "params": {
+      "temp": "80°C",
+      "time": "10분"
+    }
+  },
+  {
+    "id": "Step_2",
+    "name": "식각",
+    "tool": "D...
+2026-02-19 13:59:29,116 - INFO - Extracted 3 steps.
+2026-02-19 13:59:29,116 - INFO - Process data stored in session_store with ID: Factory_A_factory_a_pos.md
+2026-02-19 13:59:29,122 - INFO - Upload request: factory=Factory_B, file=factory_b_pos.md
+2026-02-19 13:59:29,123 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_b_pos.md. Starting Docling...
+2026-02-19 13:59:29,123 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_b_pos.md
+2026-02-19 13:59:29,127 - INFO - detected formats: [<InputFormat.MD: 'md'>]
+2026-02-19 13:59:29,127 - INFO - Going to convert document batch...
+2026-02-19 13:59:29,127 - INFO - Processing document factory_b_pos.md
+2026-02-19 13:59:31,256 - INFO - Finished converting document factory_b_pos.md in 2.12 sec.
+2026-02-19 13:59:31,266 - INFO - Docling conversion complete. Tables: 0
+2026-02-19 13:59:31,266 - INFO - Docling finished. Markdown length: 569
+2026-02-19 13:59:31,266 - INFO - Extracting steps from markdown...
+2026-02-19 13:59:31,266 - INFO - Sending extract_steps request. Text length: 569
+2026-02-19 14:01:26,825 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 14:01:26,832 - INFO - Raw Steps Response: [
+  {
+    "name": "세정",
+    "tool": "SC-1 Batch Type",
+    "params": {
+      "temp": "80°C",
+      "time": "12 minutes"
+    }
+  },
+  {
+    "name": "식각",
+    "tool": "ICP Etcher (Inductive Coupled Plas...
+2026-02-19 14:01:26,835 - INFO - Extracted 4 steps.
+2026-02-19 14:02:09,755 - INFO - Backend server starting/restarting...
+2026-02-19 14:02:49,575 - INFO - Upload request: factory=Factory_A, file=factory_A.pdf
+2026-02-19 14:02:49,577 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf. Starting Docling...
+2026-02-19 14:02:49,577 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf
+2026-02-19 14:02:49,601 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 14:02:49,777 - INFO - Going to convert document batch...
+2026-02-19 14:02:49,777 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 11ea31be9abc472bf019f6c97f75fd12
+2026-02-19 14:02:49,838 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 14:02:49,850 - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-02-19 14:02:49,907 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 14:02:49,929 - INFO - Registered ocr engines: ['auto', 'easyocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-02-19 14:02:50,049 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 14:02:50,053 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 14:02:50,753 - INFO - Accelerator device: 'cpu'
+2026-02-19 14:02:52,043 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 14:02:52,093 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 14:02:52,107 - INFO - Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-02-19 14:02:52,133 - INFO - Accelerator device: 'cpu'
+2026-02-19 14:02:53,526 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 14:02:53,531 - INFO - Registered table structure engines: ['docling_tableformer']
+2026-02-19 14:02:53,865 - INFO - Accelerator device: 'cpu'
+2026-02-19 14:02:54,440 - INFO - Processing document factory_A.pdf
+2026-02-19 14:03:06,439 - INFO - Finished converting document factory_A.pdf in 16.86 sec.
+2026-02-19 14:03:06,487 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 14:03:06,488 - INFO - Docling finished. Markdown length: 2359
+2026-02-19 14:03:06,488 - INFO - Extracting steps from markdown...
+2026-02-19 14:03:06,488 - INFO - Sending extract_steps request. Text length: 2359
+2026-02-19 14:05:45,404 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 14:05:45,404 - INFO - Raw Steps Response: [
+  {
+    "id": "Step_1",
+    "name": "산화",
+    "tool": "TEL Alpha-8SE",
+    "params": {
+      "temp": "1000°C",
+      "gas": "O₂",
+      "time": "30분"
+    }
+  },
+  {
+    "id": "Step_2",
+    "name": "...
+2026-02-19 14:05:45,412 - INFO - Extracted 7 steps.
+2026-02-19 14:05:45,412 - INFO - Process data stored in session_store with ID: Factory_A_factory_A.pdf
+2026-02-19 14:05:45,416 - INFO - Upload request: factory=Factory_B, file=factory_B.pdf
+2026-02-19 14:05:45,420 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_B.pdf. Starting Docling...
+2026-02-19 14:05:45,420 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_B.pdf
+2026-02-19 14:05:45,458 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 14:05:45,458 - INFO - Going to convert document batch...
+2026-02-19 14:05:45,458 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 6d204c5a0f61fb6f12a7db33cf311988
+2026-02-19 14:05:45,460 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 14:05:45,464 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 14:05:45,464 - INFO - Accelerator device: 'cpu'
+2026-02-19 14:05:46,284 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 14:05:46,284 - INFO - Accelerator device: 'cpu'
+2026-02-19 14:05:47,245 - INFO - Accelerator device: 'cpu'
+2026-02-19 14:05:47,695 - INFO - Processing document factory_B.pdf
+2026-02-19 14:05:59,590 - INFO - Finished converting document factory_B.pdf in 14.17 sec.
+2026-02-19 14:05:59,597 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 14:05:59,597 - INFO - Docling finished. Markdown length: 2201
+2026-02-19 14:05:59,597 - INFO - Extracting steps from markdown...
+2026-02-19 14:05:59,597 - INFO - Sending extract_steps request. Text length: 2201
+2026-02-19 14:09:22,909 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 14:09:22,916 - INFO - Raw Steps Response: ...
+2026-02-19 14:09:22,919 - INFO - Extracted 0 steps.
+2026-02-19 14:09:22,920 - INFO - Process data stored in session_store with ID: Factory_B_factory_B.pdf
+2026-02-19 14:09:22,930 - INFO - Comparison request: Factory_A_factory_A.pdf vs Factory_B_factory_B.pdf
+2026-02-19 14:09:22,931 - INFO - Generating summary report. Prompt length: 868
+2026-02-19 14:10:59,866 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 14:10:59,871 - INFO - Summary report generated. Length: 1572
+2026-02-19 14:10:59,874 - INFO - Comparison completed successfully.
+2026-02-19 14:14:22,965 - INFO - Chat request: 장비 조건 알려주세요
+2026-02-19 14:14:22,965 - INFO - Q&A Context prepared. Length: 400
+2026-02-19 14:14:22,965 - INFO - Answering question: 장비 조건 알려주세요. Context length: 400
+2026-02-19 14:14:37,037 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 14:14:37,042 - INFO - Answer generated. Length: 728
+2026-02-19 14:14:37,045 - INFO - Q&A response generated.
+2026-02-19 15:22:38,302 - INFO - Backend server starting/restarting...
+2026-02-19 15:23:01,202 - INFO - Upload request: factory=Factory_A, file=factory_A.pdf
+2026-02-19 15:23:01,204 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf. Starting Docling...
+2026-02-19 15:23:01,204 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf
+2026-02-19 15:23:01,230 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 15:23:01,392 - INFO - Going to convert document batch...
+2026-02-19 15:23:01,392 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 11ea31be9abc472bf019f6c97f75fd12
+2026-02-19 15:23:01,450 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 15:23:01,462 - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-02-19 15:23:01,509 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 15:23:01,526 - INFO - Registered ocr engines: ['auto', 'easyocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-02-19 15:23:01,631 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 15:23:01,633 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 15:23:02,282 - INFO - Accelerator device: 'cpu'
+2026-02-19 15:23:03,535 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 15:23:03,583 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 15:23:03,598 - INFO - Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-02-19 15:23:03,619 - INFO - Accelerator device: 'cpu'
+2026-02-19 15:23:05,070 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 15:23:05,077 - INFO - Registered table structure engines: ['docling_tableformer']
+2026-02-19 15:23:05,393 - INFO - Accelerator device: 'cpu'
+2026-02-19 15:23:05,971 - INFO - Processing document factory_A.pdf
+2026-02-19 15:23:16,176 - INFO - Finished converting document factory_A.pdf in 14.97 sec.
+2026-02-19 15:23:16,221 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 15:23:16,221 - INFO - Docling finished. Markdown length: 2359
+2026-02-19 15:23:16,221 - INFO - Extracting steps from markdown...
+2026-02-19 15:23:16,221 - INFO - Sending extract_steps request. Text length: 2359
+2026-02-19 15:27:59,728 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 15:27:59,736 - INFO - Raw Steps Response: Based on the provided data and the example output format, I've processed the input to extract the **process name**, **tool name** (where specified in the example, otherwise omitted as per standard pra...
+2026-02-19 15:27:59,740 - INFO - Extracted 12 steps.
+2026-02-19 15:37:01,208 - INFO - Backend server starting/restarting...
+2026-02-19 15:38:10,674 - INFO - Upload request: factory=Factory_A, file=factory_A.pdf
+2026-02-19 15:38:10,676 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf. Starting Docling...
+2026-02-19 15:38:10,676 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf
+2026-02-19 15:38:10,701 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 15:38:10,849 - INFO - Going to convert document batch...
+2026-02-19 15:38:10,850 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 11ea31be9abc472bf019f6c97f75fd12
+2026-02-19 15:38:10,906 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 15:38:10,916 - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-02-19 15:38:10,959 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 15:38:10,974 - INFO - Registered ocr engines: ['auto', 'easyocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-02-19 15:38:11,064 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 15:38:11,066 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 15:38:11,605 - INFO - Accelerator device: 'cpu'
+2026-02-19 15:38:12,973 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 15:38:13,021 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 15:38:13,035 - INFO - Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-02-19 15:38:13,057 - INFO - Accelerator device: 'cpu'
+2026-02-19 15:38:14,473 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 15:38:14,478 - INFO - Registered table structure engines: ['docling_tableformer']
+2026-02-19 15:38:14,794 - INFO - Accelerator device: 'cpu'
+2026-02-19 15:38:15,379 - INFO - Processing document factory_A.pdf
+2026-02-19 15:38:27,952 - INFO - Finished converting document factory_A.pdf in 17.28 sec.
+2026-02-19 15:38:28,011 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 15:38:28,012 - INFO - Docling finished. Markdown length: 2359
+2026-02-19 15:38:28,012 - INFO - Extracting steps from markdown...
+2026-02-19 15:38:28,012 - INFO - Sending extract_steps request. Text length: 2359
+2026-02-19 15:43:20,906 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 15:43:20,914 - INFO - Raw Steps Response: ...
+2026-02-19 15:43:20,918 - INFO - Extracted 0 steps.
+2026-02-19 15:43:20,919 - INFO - Process data stored in session_store with ID: Factory_A_factory_A.pdf
+2026-02-19 15:43:20,926 - INFO - Upload request: factory=Factory_B, file=factory_B.pdf
+2026-02-19 15:43:20,928 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_B.pdf. Starting Docling...
+2026-02-19 15:43:20,928 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_B.pdf
+2026-02-19 15:43:20,971 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 15:43:20,973 - INFO - Going to convert document batch...
+2026-02-19 15:43:20,973 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 6d204c5a0f61fb6f12a7db33cf311988
+2026-02-19 15:43:20,976 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 15:43:20,978 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 15:43:20,978 - INFO - Accelerator device: 'cpu'
+2026-02-19 15:43:22,003 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 15:43:22,003 - INFO - Accelerator device: 'cpu'
+2026-02-19 15:43:23,934 - INFO - Accelerator device: 'cpu'
+2026-02-19 15:43:24,448 - INFO - Processing document factory_B.pdf
+2026-02-19 15:43:39,417 - INFO - Finished converting document factory_B.pdf in 18.49 sec.
+2026-02-19 15:43:39,427 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 15:43:39,428 - INFO - Docling finished. Markdown length: 2201
+2026-02-19 15:43:39,428 - INFO - Extracting steps from markdown...
+2026-02-19 15:43:39,428 - INFO - Sending extract_steps request. Text length: 2201
+2026-02-19 15:46:18,954 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 15:46:18,961 - INFO - Raw Steps Response: [
+  {
+    "id": "Step_1",
+    "name": "산화 (Oxidation)",
+    "tool": "TEL Alpha-8S",
+    "params": {
+      "temp": "1000C",
+      "time": "30min"
+    }
+  },
+  {
+    "id": "Step_2",
+    "name": "포토리소그래피...
+2026-02-19 15:46:18,965 - INFO - Extracted 12 steps.
+2026-02-19 15:46:18,965 - INFO - Process data stored in session_store with ID: Factory_B_factory_B.pdf
+2026-02-19 15:46:19,291 - INFO - Comparison request: Factory_A_factory_A.pdf vs Factory_B_factory_B.pdf
+2026-02-19 15:46:19,291 - INFO - Generating summary report. Prompt length: 1535
+2026-02-19 15:48:01,313 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 15:48:01,316 - INFO - Summary report generated. Length: 965
+2026-02-19 15:48:01,321 - INFO - Comparison completed successfully.
+2026-02-19 15:54:12,371 - INFO - Backend server starting/restarting...
+2026-02-19 15:55:00,517 - INFO - Upload request: factory=Factory_A, file=factory_A.pdf
+2026-02-19 15:55:00,518 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf. Starting Docling...
+2026-02-19 15:55:00,518 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf
+2026-02-19 15:55:00,547 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 15:55:00,685 - INFO - Going to convert document batch...
+2026-02-19 15:55:00,685 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 11ea31be9abc472bf019f6c97f75fd12
+2026-02-19 15:55:00,742 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 15:55:00,751 - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-02-19 15:55:00,796 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 15:55:00,810 - INFO - Registered ocr engines: ['auto', 'easyocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-02-19 15:55:00,900 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 15:55:00,902 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 15:55:01,479 - INFO - Accelerator device: 'cpu'
+2026-02-19 15:55:02,804 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 15:55:02,852 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 15:55:02,867 - INFO - Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-02-19 15:55:02,890 - INFO - Accelerator device: 'cpu'
+2026-02-19 15:55:04,449 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 15:55:04,455 - INFO - Registered table structure engines: ['docling_tableformer']
+2026-02-19 15:55:04,766 - INFO - Accelerator device: 'cpu'
+2026-02-19 15:55:05,334 - INFO - Processing document factory_A.pdf
+2026-02-19 15:55:18,462 - INFO - Finished converting document factory_A.pdf in 17.94 sec.
+2026-02-19 15:55:18,526 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 15:55:18,527 - INFO - Docling finished. Markdown length: 2359
+2026-02-19 15:55:18,527 - INFO - Extracting steps from markdown...
+2026-02-19 15:55:18,528 - INFO - Sending extract_steps request. Text length: 2359
+2026-02-19 16:05:19,229 - ERROR - Error in extract_process_steps_from_text: 
+2026-02-19 16:06:07,347 - INFO - Backend server starting/restarting...
+2026-02-19 16:06:28,831 - INFO - Upload request: factory=Factory_A, file=factory_A.pdf
+2026-02-19 16:06:28,834 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf. Starting Docling...
+2026-02-19 16:06:28,834 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf
+2026-02-19 16:06:28,856 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 16:06:29,013 - INFO - Going to convert document batch...
+2026-02-19 16:06:29,014 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 11ea31be9abc472bf019f6c97f75fd12
+2026-02-19 16:06:29,065 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:06:29,077 - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-02-19 16:06:29,127 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:06:29,146 - INFO - Registered ocr engines: ['auto', 'easyocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-02-19 16:06:29,240 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 16:06:29,242 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 16:06:29,850 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:06:31,133 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 16:06:31,181 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:06:31,196 - INFO - Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-02-19 16:06:31,220 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:06:32,721 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:06:32,726 - INFO - Registered table structure engines: ['docling_tableformer']
+2026-02-19 16:06:33,032 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:06:33,542 - INFO - Processing document factory_A.pdf
+2026-02-19 16:06:45,229 - INFO - Finished converting document factory_A.pdf in 16.39 sec.
+2026-02-19 16:06:45,290 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 16:06:45,291 - INFO - Docling finished. Markdown length: 2359
+2026-02-19 16:06:45,291 - INFO - Extracting steps from markdown...
+2026-02-19 16:06:45,291 - INFO - Sending extract_steps request. Text length: 2359
+2026-02-19 16:10:43,448 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 16:10:43,454 - INFO - Raw Steps Response: ...
+2026-02-19 16:10:43,457 - INFO - Extracted 0 steps.
+2026-02-19 16:10:43,457 - INFO - Process data stored in session_store with ID: Factory_A_factory_A.pdf
+2026-02-19 16:10:43,470 - INFO - Upload request: factory=Factory_B, file=factory_B.pdf
+2026-02-19 16:10:43,470 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_B.pdf. Starting Docling...
+2026-02-19 16:10:43,470 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_B.pdf
+2026-02-19 16:10:43,502 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 16:10:43,502 - INFO - Going to convert document batch...
+2026-02-19 16:10:43,510 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 6d204c5a0f61fb6f12a7db33cf311988
+2026-02-19 16:10:43,512 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 16:10:43,514 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 16:10:43,514 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:10:44,361 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 16:10:44,363 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:10:45,976 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:10:46,420 - INFO - Processing document factory_B.pdf
+2026-02-19 16:10:58,470 - INFO - Finished converting document factory_B.pdf in 15.00 sec.
+2026-02-19 16:10:58,479 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 16:10:58,479 - INFO - Docling finished. Markdown length: 2201
+2026-02-19 16:10:58,479 - INFO - Extracting steps from markdown...
+2026-02-19 16:10:58,479 - INFO - Sending extract_steps request. Text length: 2201
+2026-02-19 16:17:09,740 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 16:17:09,749 - INFO - Raw Steps Response: ...
+2026-02-19 16:17:09,753 - INFO - Extracted 0 steps.
+2026-02-19 16:17:09,753 - INFO - Process data stored in session_store with ID: Factory_B_factory_B.pdf
+2026-02-19 16:17:10,077 - INFO - Comparison request: Factory_A_factory_A.pdf vs Factory_B_factory_B.pdf
+2026-02-19 16:17:10,078 - INFO - Generating summary report. Prompt length: 489
+2026-02-19 16:18:28,952 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 16:18:28,958 - INFO - Summary report generated. Length: 513
+2026-02-19 16:18:28,961 - INFO - Comparison completed successfully.
+2026-02-19 16:25:25,764 - INFO - Backend server starting/restarting...
+2026-02-19 16:25:52,478 - INFO - Upload request: factory=Factory_A, file=factory_A.pdf
+2026-02-19 16:25:52,480 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf. Starting Docling...
+2026-02-19 16:25:52,481 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf
+2026-02-19 16:25:52,507 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 16:25:52,682 - INFO - Going to convert document batch...
+2026-02-19 16:25:52,682 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 11ea31be9abc472bf019f6c97f75fd12
+2026-02-19 16:25:52,741 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:25:52,753 - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-02-19 16:25:52,813 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:25:52,835 - INFO - Registered ocr engines: ['auto', 'easyocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-02-19 16:25:52,974 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 16:25:52,977 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 16:25:53,758 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:25:55,164 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 16:25:55,221 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:25:55,239 - INFO - Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-02-19 16:25:55,267 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:25:56,788 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:25:56,793 - INFO - Registered table structure engines: ['docling_tableformer']
+2026-02-19 16:25:57,125 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:25:57,728 - INFO - Processing document factory_A.pdf
+2026-02-19 16:26:10,486 - INFO - Finished converting document factory_A.pdf in 18.00 sec.
+2026-02-19 16:26:10,540 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 16:26:10,541 - INFO - Docling finished. Markdown length: 2359
+2026-02-19 16:26:10,541 - INFO - Extracting steps from markdown...
+2026-02-19 16:26:10,541 - INFO - Sending extract_steps request to llama3.1:latest. Text length: 2359
+2026-02-19 16:26:41,759 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 16:26:41,765 - INFO - Raw Response: **공정 단계 추출 결과**
+
+```
+[
+  {
+    "id": "Step_1",
+    "name": "산화 (Oxidation)",
+    "tool": "TEL Alpha-8SE",
+    "params": {"temp": "1000C", "time": "30min"}
+  },
+  {
+    "id": "Step_2",
+    "name": "포토리...
+2026-02-19 16:26:41,766 - INFO - Extracted 12 steps.
+2026-02-19 16:26:41,769 - INFO - Extracted 12 steps.
+2026-02-19 16:26:41,769 - INFO - Process data stored in session_store with ID: Factory_A_factory_A.pdf
+2026-02-19 16:26:41,783 - INFO - Upload request: factory=Factory_B, file=factory_B.pdf
+2026-02-19 16:26:41,784 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_B.pdf. Starting Docling...
+2026-02-19 16:26:41,784 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_B.pdf
+2026-02-19 16:26:41,821 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 16:26:41,823 - INFO - Going to convert document batch...
+2026-02-19 16:26:41,823 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 6d204c5a0f61fb6f12a7db33cf311988
+2026-02-19 16:26:41,826 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 16:26:41,828 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 16:26:41,828 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:26:42,978 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 16:26:42,978 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:26:43,959 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:26:44,441 - INFO - Processing document factory_B.pdf
+2026-02-19 16:26:58,949 - INFO - Finished converting document factory_B.pdf in 17.17 sec.
+2026-02-19 16:26:58,960 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 16:26:58,960 - INFO - Docling finished. Markdown length: 2201
+2026-02-19 16:26:58,960 - INFO - Extracting steps from markdown...
+2026-02-19 16:26:58,961 - INFO - Sending extract_steps request to llama3.1:latest. Text length: 2201
+2026-02-19 16:27:12,279 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 16:27:12,284 - INFO - Raw Response: **공정 단계 추출 결과**
+```json
+[
+  {
+    "id": "Step_1",
+    "name": "산화 (Oxidation)",
+    "tool": "TEL Alpha-8S",
+    "params": {"temp": "900C", "atmos": "N2/O2"}
+  },
+  {
+    "id": "Step_2",
+    "name": "포...
+2026-02-19 16:27:12,284 - INFO - Extracted 12 steps.
+2026-02-19 16:27:12,286 - INFO - Extracted 12 steps.
+2026-02-19 16:30:18,926 - INFO - Backend server starting/restarting...
+2026-02-19 16:30:36,857 - INFO - Upload request: factory=Factory_A, file=factory_A.pdf
+2026-02-19 16:30:36,858 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf. Starting Docling...
+2026-02-19 16:30:36,858 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf
+2026-02-19 16:30:36,884 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 16:30:37,055 - INFO - Going to convert document batch...
+2026-02-19 16:30:37,055 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 11ea31be9abc472bf019f6c97f75fd12
+2026-02-19 16:30:37,114 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:30:37,127 - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-02-19 16:30:37,183 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:30:37,205 - INFO - Registered ocr engines: ['auto', 'easyocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-02-19 16:30:37,311 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 16:30:37,314 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 16:30:37,963 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:30:39,271 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 16:30:39,324 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:30:39,340 - INFO - Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-02-19 16:30:39,366 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:30:40,850 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:30:40,855 - INFO - Registered table structure engines: ['docling_tableformer']
+2026-02-19 16:30:41,167 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:30:41,733 - INFO - Processing document factory_A.pdf
+2026-02-19 16:30:54,432 - INFO - Finished converting document factory_A.pdf in 17.56 sec.
+2026-02-19 16:30:54,486 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 16:30:54,486 - INFO - Docling finished. Markdown length: 2359
+2026-02-19 16:30:54,486 - INFO - Extracting steps from markdown...
+2026-02-19 16:30:54,487 - INFO - Sending extract_steps request to llama3.1:latest. Text length: 2359
+2026-02-19 16:31:09,029 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 16:31:09,036 - INFO - Raw Response: ### Step: [전공정]
+[
+  {
+    "id": "Step_1",
+    "name": "산화 (Oxidation)",
+    "tool": "TEL Alpha-8SE",
+    "params": {"temp": "1000", "gas": "O₂", "time": "30분"}
+  },
+  {
+    "id": "Step_2",
+    "name":...
+2026-02-19 16:31:09,037 - WARNING - Failed to parse JSON even with regex. Raw snippet: ### Step: [전공정]
+[
+  {
+    "id": "Step_1",
+    "name": "산화 (Oxidation)",
+    "tool": "TEL Alpha-8SE",
+    "params": {"temp": "1000", "gas": "O₂", "time": "30분"}
+  },
+  {
+    "id": "Step_2",
+    "name":...
+2026-02-19 16:31:09,037 - INFO - Extracted 0 steps.
+2026-02-19 16:31:09,039 - INFO - Extracted 0 steps.
+2026-02-19 16:31:09,040 - INFO - Process data stored in session_store with ID: Factory_A_factory_A.pdf
+2026-02-19 16:31:09,047 - INFO - Upload request: factory=Factory_B, file=factory_B.pdf
+2026-02-19 16:31:09,049 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_B.pdf. Starting Docling...
+2026-02-19 16:31:09,049 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_B.pdf
+2026-02-19 16:31:09,093 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 16:31:09,095 - INFO - Going to convert document batch...
+2026-02-19 16:31:09,095 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 6d204c5a0f61fb6f12a7db33cf311988
+2026-02-19 16:31:09,098 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 16:31:09,101 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 16:31:09,101 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:31:10,127 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 16:31:10,127 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:31:11,152 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:31:11,667 - INFO - Processing document factory_B.pdf
+2026-02-19 16:31:26,027 - INFO - Finished converting document factory_B.pdf in 16.99 sec.
+2026-02-19 16:31:26,036 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 16:31:26,036 - INFO - Docling finished. Markdown length: 2201
+2026-02-19 16:31:26,036 - INFO - Extracting steps from markdown...
+2026-02-19 16:31:26,036 - INFO - Sending extract_steps request to llama3.1:latest. Text length: 2201
+2026-02-19 16:31:39,306 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 16:31:39,312 - INFO - Raw Response: **공정 단계 추출 결과**
+[
+  {
+    "id": "Step_1",
+    "name": "산화",
+    "tool": "TEL Alpha-8S",
+    "params": {"temp": "900C", "time": "25분"}
+  },
+  {
+    "id": "Step_2",
+    "name": "포토리소그래피",
+    "tool": "A...
+2026-02-19 16:31:39,312 - INFO - Extracted 12 steps.
+2026-02-19 16:31:39,314 - INFO - Extracted 12 steps.
+2026-02-19 16:31:39,314 - INFO - Process data stored in session_store with ID: Factory_B_factory_B.pdf
+2026-02-19 16:31:39,323 - INFO - Comparison request: Factory_A_factory_A.pdf vs Factory_B_factory_B.pdf
+2026-02-19 16:31:39,324 - INFO - Generating summary report. Prompt length: 1213
+2026-02-19 16:31:58,400 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 16:31:58,406 - INFO - Summary report generated. Length: 1565
+2026-02-19 16:31:58,409 - INFO - Comparison completed successfully.
+2026-02-19 16:32:42,826 - INFO - Chat request: factory B의 공정 순서 알려줘
+2026-02-19 16:32:42,826 - INFO - Q&A Context prepared. Length: 710
+2026-02-19 16:32:42,826 - INFO - Answering question: factory B의 공정 순서 알려줘. Context length: 710
+2026-02-19 16:32:47,253 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 16:32:47,259 - INFO - Answer generated. Length: 305
+2026-02-19 16:32:47,262 - INFO - Q&A response generated.
+2026-02-19 16:48:22,190 - INFO - Backend server starting/restarting...
+2026-02-19 16:48:41,169 - INFO - Upload request: factory=Factory_A, file=factory_A.pdf
+2026-02-19 16:48:41,172 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf. Starting Docling...
+2026-02-19 16:48:41,173 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_A.pdf
+2026-02-19 16:48:41,209 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 16:48:41,388 - INFO - Going to convert document batch...
+2026-02-19 16:48:41,388 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 11ea31be9abc472bf019f6c97f75fd12
+2026-02-19 16:48:41,445 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:48:41,458 - INFO - Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+2026-02-19 16:48:41,512 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:48:41,532 - INFO - Registered ocr engines: ['auto', 'easyocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+2026-02-19 16:48:41,647 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 16:48:41,649 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 16:48:42,276 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:48:43,665 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 16:48:43,716 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:48:43,732 - INFO - Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+2026-02-19 16:48:43,755 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:48:45,170 - INFO - Loading plugin 'docling_defaults'
+2026-02-19 16:48:45,178 - INFO - Registered table structure engines: ['docling_tableformer']
+2026-02-19 16:48:45,470 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:48:45,933 - INFO - Processing document factory_A.pdf
+2026-02-19 16:48:55,913 - INFO - Finished converting document factory_A.pdf in 14.74 sec.
+2026-02-19 16:48:55,956 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 16:48:55,956 - INFO - Docling finished. Markdown length: 2359
+2026-02-19 16:48:55,956 - INFO - Extracting steps from markdown...
+2026-02-19 16:48:55,956 - INFO - Sending extract_steps request to llama3.1:latest. Text length: 2359
+2026-02-19 16:49:13,784 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 16:49:13,784 - INFO - Raw Response: [
+  {
+    "id": "Step_1", 
+    "name": "산화 (Oxidation)", 
+    "tool": "TEL Alpha-8SE", 
+    "params": {"temp": "1000C", "gas": "O2"}
+  },
+  {
+    "id": "Step_2", 
+    "name": "포토리소그래피 (Photolithograph...
+2026-02-19 16:49:13,784 - INFO - Extracted 12 steps.
+2026-02-19 16:49:13,791 - INFO - Extracted 12 steps.
+2026-02-19 16:49:13,791 - INFO - Process data stored in session_store with ID: Factory_A_factory_A.pdf
+2026-02-19 16:49:13,803 - INFO - Upload request: factory=Factory_B, file=factory_B.pdf
+2026-02-19 16:49:13,804 - INFO - File saved to D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_B.pdf. Starting Docling...
+2026-02-19 16:49:13,804 - INFO - Docling converting: D:\work\AI_Test\antigravity\prj1\backend\data\uploads\factory_B.pdf
+2026-02-19 16:49:13,836 - INFO - detected formats: [<InputFormat.PDF: 'pdf'>]
+2026-02-19 16:49:13,837 - INFO - Going to convert document batch...
+2026-02-19 16:49:13,838 - INFO - Initializing pipeline for StandardPdfPipeline with options hash 6d204c5a0f61fb6f12a7db33cf311988
+2026-02-19 16:49:13,840 - INFO - rapidocr cannot be used because onnxruntime is not installed.
+2026-02-19 16:49:13,842 - INFO - easyocr cannot be used because it is not installed.
+2026-02-19 16:49:13,842 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:49:14,674 - INFO - Auto OCR model selected rapidocr with torch.
+2026-02-19 16:49:14,675 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:49:15,655 - INFO - Accelerator device: 'cpu'
+2026-02-19 16:49:16,090 - INFO - Processing document factory_B.pdf
+2026-02-19 16:49:28,226 - INFO - Finished converting document factory_B.pdf in 14.42 sec.
+2026-02-19 16:49:28,236 - INFO - Docling conversion complete. Tables: 2
+2026-02-19 16:49:28,236 - INFO - Docling finished. Markdown length: 2201
+2026-02-19 16:49:28,236 - INFO - Extracting steps from markdown...
+2026-02-19 16:49:28,236 - INFO - Sending extract_steps request to llama3.1:latest. Text length: 2201
+2026-02-19 16:49:41,224 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 16:49:41,226 - INFO - Raw Response: [
+  {
+    "id": "Step_1", 
+    "name": "산화", 
+    "tool": "TEL Alpha-8S", 
+    "params": {"temp": "900 °C", "gas": "N2/O2 (25 분)"}
+  },
+  {
+    "id": "Step_2", 
+    "name": "포토리소그래피", 
+    "tool": "AS...
+2026-02-19 16:49:41,226 - INFO - Extracted 12 steps.
+2026-02-19 16:49:41,232 - INFO - Extracted 12 steps.
+2026-02-19 16:49:41,232 - INFO - Process data stored in session_store with ID: Factory_B_factory_B.pdf
+2026-02-19 16:49:41,241 - INFO - Comparison request: Factory_A_factory_A.pdf vs Factory_B_factory_B.pdf
+2026-02-19 16:49:41,241 - INFO - Generating summary report. Prompt length: 2046
+2026-02-19 16:50:05,025 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2026-02-19 16:50:05,030 - INFO - Summary report generated. Length: 2299
+2026-02-19 16:50:05,032 - INFO - Comparison completed successfully.

@@ -1,6 +1,9 @@
 from docling.document_converter import DocumentConverter
 import os
+import logging
 from typing import Dict, Any
+
+logger = logging.getLogger(__name__)
 
 class DoclingService:
     def __init__(self, output_dir: str = None):
@@ -17,6 +20,7 @@ class DoclingService:
 
     def convert_document(self, file_path: str) -> Dict[str, Any]:
         """Convert document to structured data and extract visual elements."""
+        logger.info(f"Docling converting: {file_path}")
         result = self.converter.convert(file_path)
         md_content = result.document.export_to_markdown()
         
@@ -29,13 +33,13 @@ class DoclingService:
         md_path = os.path.join(session_dir, f"{base_name}.md")
         with open(md_path, "w", encoding="utf-8") as f:
             f.write(md_content)
+        
+        tables_count = len(result.document.tables) if hasattr(result.document, 'tables') else 0
+        logger.info(f"Docling conversion complete. Tables: {tables_count}")
             
         # Extract images (flowcharts, etc.)
-        # Note: Docling image extraction logic varies by version, 
-        # using a general approach for the skeleton.
         image_paths = []
         for i, node in enumerate(result.document.pages):
-            # Skeleton logic for extracting images from nodes
             pass
             
         return {
@@ -43,7 +47,7 @@ class DoclingService:
             "markdown": md_content,
             "md_path": md_path,
             "session_dir": session_dir,
-            "tables_count": len(result.document.tables) if hasattr(result.document, 'tables') else 0,
+            "tables_count": tables_count,
             "image_paths": image_paths
         }
 
